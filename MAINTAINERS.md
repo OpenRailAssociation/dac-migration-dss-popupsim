@@ -10,8 +10,9 @@ This document lists the Maintainers of the Project. Maintainers may be added onc
 
 | **NAME** | **Organization** |
 | --- | --- |
-| Jan-Hendrik Wendisch | DB Systel GmbH |
-| Volker Kühn | DB Systel GmbH |
+|  |  |
+|  | |
 
+This project is retired and therefore no longer maintained.
 ---
 Based on [GitHub's Minimum Viable Governance (MVG)](https://github.com/github/MVG). Licensed under the [CC-BY 4.0 License](https://creativecommons.org/licenses/by/4.0/).
