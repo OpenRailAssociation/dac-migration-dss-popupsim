@@ -1,10 +1,25 @@
 # PopUpSim - DAC Migration Simulation Tool
 
-[![Badge Stage 1](https://openrailassociation.org/badges/openrail-project-stage-1.svg)](https://link.openrailassociation.org/stage-1)
+[![Badge Stage 4](https://openrailassociation.org/badges/openrail-project-stage-4.svg)](https://link.openrailassociation.org/stage-4)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python Backend](https://img.shields.io/badge/Backend-Python%203.13+-blue.svg)](https://www.python.org/downloads/)
 
-PopUpSim is a microscopic simulation system for optimizing Pop-Up retrofitting sites during the European freight rail industry's transition to Digital Automatic Couplers (DAC). The tool simulates the complex logistics of retrofitting approximately 500,000 freight wagons during the critical 3-week "Big Bang" migration period (2029-2034).
+
+<h3>This repository is retired and therefore is no longer maintained</h3>
+<p>You can’t contribute here anymore. However, you are welcome to use the existing code or to fork it and build your own software based on it.
+DAC Migration DSS was a subproject of the larger <a href="https://github.com/OpenRailAssociation/dac-migration-dss">DAC Migration DSS</a>.</p>
+<p>
+As of the time this was written (2026-12-01), DAC migration is still a major challenge, and we still believe some software-based support for the problem is necessary. So, if you want to work on this, there are several options:
+</p>
+<ul> 
+<li>Contact the OpenRail Association if you want to pursue the idea of PopUpSim (simulation-based microscopic simulation) further. This repository can be reactivated at any time if you want to develop it further and have the necessary resources to sustain the development.</li>
+<li>If you want to develop software tackling one of the challenges associated with DAC migration but choose a different approach, consider starting another subproject within the DAC Migration DSS. Please contact the OpenRail Association or the maintainers of the DAC Migration DSS.</li>
+<li>If you want to develop any other software related to railways, just contact the OpenRail Association.</li>
+</ul>
+<h3>If you are interested anyway...</h3>
+<p>
+PopUpSim is a microscopic simulation system for optimizing Pop-Up retrofitting sites during the European freight rail industry's transition to Digital Automatic Couplers (DAC). The tool simulates the complex logistics of retrofitting approximately 500,000 freight wagons during the critical 3-week "Big Bang" migration period (2029-2034). 
+</p>
 
 > [!NOTE]  
 > The Pandas dependency is pinned to an exact version (`pandas==3.0.5`) to avoid a
