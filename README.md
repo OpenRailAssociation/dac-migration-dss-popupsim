@@ -3,6 +3,7 @@
 [![Badge Stage 4](https://openrailassociation.org/badges/openrail-project-stage-4.svg)](https://link.openrailassociation.org/stage-4)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Python Backend](https://img.shields.io/badge/Backend-Python%203.13+-blue.svg)](https://www.python.org/downloads/)
+[![CI](https://github.com/OpenRailAssociation/dac-migration-dss-popupsim/actions/workflows/python-backend.yaml/badge.svg?branch=main)](https://github.com/OpenRailAssociation/dac-migration-dss-popupsim/actions/workflows/python-backend.yaml)
 
 
 <h3>This repository is retired and therefore is no longer maintained</h3>
